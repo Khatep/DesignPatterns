@@ -1,15 +1,14 @@
-package decorator.components;
+package decorator.core.components;
 
-import decorator.Beverage;
+import decorator.core.Beverage;
 import decorator.domain.Size;
 
 import java.math.BigDecimal;
 
-public class HouseBlend extends Beverage {
-    public HouseBlend(String description, BigDecimal basicCost, Size size) {
-        super(description, basicCost, size);
+public class Espresso extends Beverage {
+    public Espresso(String description, BigDecimal cost, Size size) {
+        super(description, cost, size);
     }
-
     @Override
     public BigDecimal cost() {
         return super.getBasicCost()

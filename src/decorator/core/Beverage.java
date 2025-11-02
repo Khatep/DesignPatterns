@@ -1,6 +1,6 @@
-package decorator;
+package decorator.core;
 
-import decorator.components.Espresso;
+import decorator.core.components.Espresso;
 import decorator.decorators.impl.Mocha;
 import decorator.decorators.impl.Whip;
 import decorator.domain.Size;

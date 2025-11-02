@@ -1,6 +1,6 @@
 package decorator.decorators;
 
-import decorator.Beverage;
+import decorator.core.Beverage;
 import decorator.domain.Size;
 
 import java.math.BigDecimal;
